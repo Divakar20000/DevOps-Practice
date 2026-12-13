@@ -1,1 +1,2 @@
 My first GitHub project.Learning Linux and Devops.
+I am learning Git and GitHub practically.
